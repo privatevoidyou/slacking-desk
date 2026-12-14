@@ -1,4 +1,4 @@
-# Slacking Desk / 摸鱼工作台
+# Slacking Desk / 多功能箱工作台
 
 插件优先的桌面工作台：壳本身只负责插件的发现、安装、启停和展示，所有功能都是插件。插件和插件开发文档在 [slacking-desk-market](https://github.com/privatevoidyou/slacking-desk-market)。
 
